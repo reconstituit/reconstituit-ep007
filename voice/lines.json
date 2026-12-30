@@ -182,6 +182,13 @@
   "misca": "3D: aterizarea"
  },
  {
+  "id": "e7d05b",
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Lângă câmp e un aerodrom. Elicopterul n-a mai ajuns până la el.",
+  "misca": "3D: aterizarea"
+ },
+ {
   "id": "e7d06",
   "cap": "Lanul de orz",
   "cine": "N",
@@ -413,6 +420,13 @@
   "misca": "o ușă spartă; 3D: harta"
  },
  {
+  "id": "e7g10b",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Ca să nu fie găsiți, milițienii dau prin stație locuri false.",
+  "misca": "o ușă spartă; 3D: harta"
+ },
+ {
   "id": "e7h01",
   "cap": "Stuful",
   "cine": "N",
@@ -508,6 +522,13 @@
   "cap": "Trei zile",
   "cine": "N",
   "text": "Urmează trei zile. O felie de brânză. Un ceai. Noaptea, focuri de armă. Cei doi se ascund sub paturi.",
+  "misca": "o cană de tablă; patul"
+ },
+ {
+  "id": "e7j01b",
+  "cap": "Trei zile",
+  "cine": "N",
+  "text": "Când se trage, îi ascund într-un camion. Apoi, într-un transportor blindat.",
   "misca": "o cană de tablă; patul"
  },
  {
