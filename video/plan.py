@@ -54,7 +54,7 @@ f08 | f08_hol~in; f08_hol@ea~left*2.6
 f09 | f09_scaun~in; f09_scaun@pe~in*2.6
 g01 | g01_telefon; g01_telefon@L~in*2.4
 g02 | g02_chei
-g03 | p_alba*0.4; g04_bord@Nu~left*2.2
+g03 | p_alba*0.4; j05_toc@Nu~left*2.6
 g04 | g04_bord~in*2.4; g04_bord@Ionenache~right*2.6
 g05 | g05_geam; g05_portiere@ei
 g06 | g06_palma
@@ -81,7 +81,7 @@ j01b | j01_camion; j01_tab@Apoi~in
 j02 | j02_farfurii; j02_farfurii@slabi~in*2.6
 j03 | j03_spate; j03_spate@vezi~in*2.4
 j04 | j04_mana; j01_masa@ca~right*2.8
-j05 | j05_toc; j05_toc@dacă~in*2.6
+j05 | j05_toc~right*2.4; j05_toc@dacă~in*2.6
 j06 | i06_poarta~out*2.8
 j07 | j07_curte
 k01 | g:patru_locuri; g:patru_locuri2@petrișor; h01_perna@petic~in*2.6

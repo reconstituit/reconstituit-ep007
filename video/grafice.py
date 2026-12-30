@@ -34,7 +34,7 @@ def minute23(c,t,d,T): n=int(23*eo(pr(t,0,min(2.0,d*.6)))); text(c,str(n),W/2,65
 def _z(c,t,d,z=2250,c0=(25.72,44.77)): _bg(c,t); P=cam((c0[0]+.02*t/d,c0[1]),z+z*.05*t/d,.5,.5); harta(c,P,"ro",{},1.); return P
 def spre_targoviste(c,t,d,T): P=_z(c,t,d); drum(c,P,[BUC,SNA,SAL],1,(.75,.80,.86),5); drum(c,P,[SAL,VAC],pr(t,.2,d*.7)); loc(c,P,SNA,"Snagov",9); loc(c,P,SAL,"Sălcuța",9,-26,40,al="r"); loc(c,P,TGV,"TÂRGOVIȘTE",t-.4,26,-16,78,col=ORG); nota(c,"traseu schematic",t,.4)
 def litri20(c,t,d,T):
-    q=at(T,"e7e11","douăzeci",1.8); text(c,"20 L",W/2,600,430,ORG,eo(pr(t,q-.1,.25)),B,"c",8); text(c,"PE LUNĂ",W/2,740,120,INK,eo(pr(t,q+.6,.3)),SB,"c",8)
+    q=at(T,"e7e11","20",1.8); text(c,"20 L",W/2,600,430,ORG,eo(pr(t,q-.1,.25)),B,"c",8); text(c,"PE LUNĂ",W/2,740,120,INK,eo(pr(t,q+.6,.3)),SB,"c",8)
     if t<q: text(c,"BENZINA",W/2,560,230,INK,eo(t/.2)*(1-eo(pr(t,q-.25,.25))),B,"c",10)
 def fuga(c,t,d,T):
     P=_z(c,t,d,4300,(25.535,44.90)); L=[TGV,(25.497,44.893),(25.583,44.885)]; drum(c,P,L,pr(t,.1,d*.7)); loc(c,P,TGV,"TÂRGOVIȘTE",9,-26,-20,74,"r"); loc(c,P,L[1],"Ulmi",t-.9,-26,64,54,"r"); loc(c,P,L[2],"Comișani",t-1.7,26,-16,54); nota(c,"traseu schematic, după dispecerul Miliției",t,.4)
