@@ -105,7 +105,7 @@ ar fi spus pilotul.
 
 25
 00:01:22,180 --> 00:01:23,520
-E 12 și nouă minute.
+E 12:09.
 
 26
 00:01:23,540 --> 00:01:28,350
@@ -508,7 +508,7 @@ La capăt e o cazarmă.
 114
 00:06:40,700 --> 00:06:45,970
 De pe acoperiș până la poarta asta
-au trecut șase ore și 26 de minute.
+au trecut 6 ore și 26 de minute.
 
 115
 00:06:46,720 --> 00:06:50,580
