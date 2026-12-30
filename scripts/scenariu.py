@@ -51,7 +51,7 @@ f|N|Dacia neagră o ia din loc, cu pietrele după ea.|3D: roata, praful
 f|N|Pe drum dispare și ultima gardă. Rămân ei doi. Și un om care se pricepe la plante.|un loc gol pe banchetă
 f|N|Petrișor îi duce unde știe el: la un centru pentru plante și semințe, la marginea orașului.|clădirea joasă, sere
 f|N|Îi pun în două camere. El, într-una, lângă hol. Ea, în alta, alături.|două uși, un hol
-f|N|Omul care avea zeci de palate așteaptă pe un scaun, să vină cineva.|un scaun, o căciulă pe masă
+f|N|Omul care hotăra totul în țară așteaptă pe un scaun, să vină cineva.|un scaun, o căciulă pe masă
 g|N|La Miliția din Târgoviște sună telefonul. O voce care nu-și spune numele: l-am văzut.|un disc de telefon
 g|N|Șefii ezită. Un subofițer spune: „Eu mă duc să-l prind.”|cheile luate de pe birou
 g|N|Ia un șofer și o Dacie albă, cu aparat radar. Nu iau nicio armă.|3D: Dacia albă

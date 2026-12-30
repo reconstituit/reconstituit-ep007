@@ -1,0 +1,1 @@
+`planuri7.py` = planurile episodului (decor, lumină, mașini, elicopter); `dauphin.py` = SA 365N; `dacia.py`, `kit.py`, `scena.py` din ep. 006; `aro3d.py`, `maine.py`, `racheta3d.py` din ep. 003. Probă: `PLAN=p_ateriz FR=110 SB_RES=960x540 python3 blender/planuri7.py`. Blocurile din jurul acoperișului și satul sunt generice, nu locurile reale.

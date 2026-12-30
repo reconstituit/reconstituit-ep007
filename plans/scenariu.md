@@ -107,7 +107,7 @@
   _clădirea joasă, sere_
 - `e7f08` Îi pun în două camere. El, într-una, lângă hol. Ea, în alta, alături.
   _două uși, un hol_
-- `e7f09` Omul care avea zeci de palate așteaptă pe un scaun, să vină cineva.
+- `e7f09` Omul care hotăra totul în țară așteaptă pe un scaun, să vină cineva.
   _un scaun, o căciulă pe masă_
 
 ## Crizantema 783
