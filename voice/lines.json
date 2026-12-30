@@ -1,0 +1,520 @@
+[
+ {
+  "id": "e7a01",
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "Un câmp de orz, lângă Titu. Douăzeci și doi decembrie, o mie nouă sute optzeci și nouă.",
+  "misca": "3D: câmpul, de sus, șoseaua"
+ },
+ {
+  "id": "e7a02",
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "La marginea șoselei, doi bătrâni încearcă să oprească o mașină.",
+  "misca": "din spate, el cu căciulă, ea în palton"
+ },
+ {
+  "id": "e7a03",
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "O mașină trece. Încă una trece.",
+  "misca": "3D: mașini care nu opresc"
+ },
+ {
+  "id": "e7a04",
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "Cu o oră în urmă, oamenii ăștia conduceau România.",
+  "misca": "căciula, aproape"
+ },
+ {
+  "id": "e7a05",
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "În ziua aceea, Nicolae Ceaușescu a făcut autostopul. L-au luat, pe rând, patru mașini.",
+  "misca": "3D: patru mașini pe un fundal negru"
+ },
+ {
+  "id": "e7a06",
+  "cap": "Doi bătrâni la șosea",
+  "cine": "N",
+  "text": "Și fiecare șofer a căutat același lucru: un loc unde să-l lase.",
+  "misca": "un ochi în oglinda retrovizoare; TITLU"
+ },
+ {
+  "id": "e7b01",
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Cu o noapte înainte, în București au fost împușcați zeci de oameni.",
+  "misca": "lumânări pe caldarâm"
+ },
+ {
+  "id": "e7b02",
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Dimineața, piața din fața Comitetului Central e plină. Înainte de prânz, mulțimea intră în clădire.",
+  "misca": "arhivă; uși care cedează"
+ },
+ {
+  "id": "e7b03",
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Pe acoperiș așteaptă un elicopter alb. Elicea se învârte deja.",
+  "misca": "3D: acoperișul, Dauphin"
+ },
+ {
+  "id": "e7b04",
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Urcă el și Elena. Doi oameni de partid. Două gărzi. Trei oameni din echipaj.",
+  "misca": "3D: siluete spre ușă"
+ },
+ {
+  "id": "e7b05",
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Nouă oameni. E prea încărcat. Se ridică greu și se leagănă.",
+  "misca": "3D: decolarea"
+ },
+ {
+  "id": "e7b06",
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "Jos, lumea arată cu degetul spre cer.",
+  "misca": "mâini ridicate"
+ },
+ {
+  "id": "e7b07",
+  "cap": "Acoperișul",
+  "cine": "N",
+  "text": "E douăsprezece și nouă minute. După douăzeci și patru de ani la putere, pleacă de pe un acoperiș.",
+  "misca": "grafic: 12:09"
+ },
+ {
+  "id": "e7c01",
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Prima oprire e la Snagov, la palatul de pe lac.",
+  "misca": "3D: harta, drumul; lacul"
+ },
+ {
+  "id": "e7c02",
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Pune mâna pe telefon. Sună în județe. Dolj. Constanța. Cluj. Argeș.",
+  "misca": "harta; o mână pe receptor"
+ },
+ {
+  "id": "e7c03",
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Nu întreabă ce e în țară. Caută un loc unde să mai fie ascultat.",
+  "misca": "firul telefonului"
+ },
+ {
+  "id": "e7c04",
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Când pleacă, cei doi oameni de partid rămân jos. Nu mai e loc pentru ei.",
+  "misca": "două siluete în pajiște"
+ },
+ {
+  "id": "e7c05",
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "Pentru un pachet alb, mare, este. Ce era în el nu s-a aflat nici azi.",
+  "misca": "pachetul, de aproape"
+ },
+ {
+  "id": "e7c06",
+  "cap": "Balta mică",
+  "cine": "N",
+  "text": "La douăsprezece patruzeci și șapte, elicopterul o ia spre Pitești.",
+  "misca": "3D: decolare peste lac"
+ },
+ {
+  "id": "e7d01",
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "La manșă e Vasile Maluțan, pilotul lui. Și pilotul vrea să scape de el.",
+  "misca": "mâini pe manșă"
+ },
+ {
+  "id": "e7d02",
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Îi spune că i-a văzut radarul. Că pot fi doborâți în orice clipă.",
+  "misca": "3D: ecranul radar"
+ },
+ {
+  "id": "e7d03",
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Unii povestesc că a fost un șiretlic. Alții, că avertismentul chiar i se auzea în căști.",
+  "misca": "casca, aproape"
+ },
+ {
+  "id": "e7d04",
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Ceaușescu alege pământul.",
+  "misca": "umbra elicopterului pe câmp"
+ },
+ {
+  "id": "e7d05",
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "La unu și nouă minute, coboară într-un lan de orz, lângă Sălcuța.",
+  "misca": "3D: aterizarea"
+ },
+ {
+  "id": "e7d06",
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Elicopterul pleacă fără ei.",
+  "misca": "3D: se depărtează; siluete mici"
+ },
+ {
+  "id": "e7d07",
+  "cap": "Lanul de orz",
+  "cine": "N",
+  "text": "Pe câmp rămân patru oameni. Și o șosea.",
+  "misca": "3D: de sus"
+ },
+ {
+  "id": "e7e01",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Una dintre gărzi iese în drum și face semn cu mâna.",
+  "misca": "o mână ridicată"
+ },
+ {
+  "id": "e7e02",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Se apropie un Mercedes alb. Nu pleacă cu el. Vine o Dacie cu patru oameni. Nu mai e loc.",
+  "misca": "3D: șoseaua"
+ },
+ {
+  "id": "e7e03",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Trec douăzeci și trei de minute.",
+  "misca": "grafic: 23 de minute"
+ },
+ {
+  "id": "e7e04",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Apoi oprește o Dacie roșie.",
+  "misca": "3D: Dacia roșie"
+ },
+ {
+  "id": "e7e05",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "La volan e un medic care face naveta. Îl cheamă Nicolae Decă.",
+  "misca": "mâini pe volan"
+ },
+ {
+  "id": "e7e06",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Îi stă în spate omul din toate tablourile.",
+  "misca": "un cui și urma unui tablou pe perete"
+ },
+ {
+  "id": "e7e07",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Televiziunea a anunțat deja că dictatorul a fugit. El vorbește despre rezistență. Vrea s-o organizeze la Târgoviște.",
+  "misca": "un televizor alb-negru; 3D: Dacia pe drum"
+ },
+ {
+  "id": "e7e08",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Medicul are altă problemă. Cum scapă de el.",
+  "misca": "ochii în oglindă"
+ },
+ {
+  "id": "e7e09",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "La Văcărești, trage pe dreapta. Spune că mașina nu mai merge. Că nu mai are benzină.",
+  "misca": "acul pe zero"
+ },
+ {
+  "id": "e7e10",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "Benzina era la rație. Douăzeci de litri pe lună.",
+  "misca": "grafic: 20 de litri"
+ },
+ {
+  "id": "e7e11",
+  "cap": "Dacia roșie",
+  "cine": "N",
+  "text": "În România lui Ceaușescu, era cea mai bună scuză din lume.",
+  "misca": "o canistră goală"
+ },
+ {
+  "id": "e7f01",
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "În sat, un om are o Dacie neagră. Nicolae Petrișor. Lucrează la protecția plantelor.",
+  "misca": "3D: Dacia neagră în curte"
+ },
+ {
+  "id": "e7f02",
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Garda îi cere s-o ia din loc. Acum.",
+  "misca": "cheia în contact"
+ },
+ {
+  "id": "e7f03",
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Merg la combinatul de oțeluri din Târgoviște. Ceaușescu vrea să le vorbească muncitorilor.",
+  "misca": "3D: harta; coșurile"
+ },
+ {
+  "id": "e7f04",
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Muncitorii îl huiduie. Apoi iau pietre.",
+  "misca": "mâini, pietre"
+ },
+ {
+  "id": "e7f05",
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Petrișor calcă accelerația.",
+  "misca": "3D: roata, praful"
+ },
+ {
+  "id": "e7f06",
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Pe drum dispare și ultima gardă. Au rămas doar ei doi. Și un om care se pricepe la plante.",
+  "misca": "un loc gol pe banchetă"
+ },
+ {
+  "id": "e7f07",
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "El îi duce unde știe: la centrul unde lucrează, la marginea orașului.",
+  "misca": "clădirea joasă, sere"
+ },
+ {
+  "id": "e7f08",
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "La două și douăzeci și șase, conducătorul statului așteaptă într-o cameră de lângă hol.",
+  "misca": "un scaun, o căciulă pe masă"
+ },
+ {
+  "id": "e7f09",
+  "cap": "Dacia neagră",
+  "cine": "N",
+  "text": "Cineva de acolo sună la Miliție.",
+  "misca": "un disc de telefon"
+ },
+ {
+  "id": "e7g01",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Vine o Dacie albă, cu aparat radar. Doi subofițeri de la circulație. Constantin Paise, treizeci și trei de ani. Ion Enache, douăzeci și șase.",
+  "misca": "3D: Dacia albă"
+ },
+ {
+  "id": "e7g02",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Le spun că au ordin să-i apere. Cei doi urcă.",
+  "misca": "două portiere"
+ },
+ {
+  "id": "e7g03",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "La intersecția de lângă combinat, cineva îi recunoaște.",
+  "misca": "o față în geam, din spate"
+ },
+ {
+  "id": "e7g04",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Mașinile se iau după ei. Îi lovesc din toate părțile.",
+  "misca": "3D: urmărirea, de sus"
+ },
+ {
+  "id": "e7g05",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Miliția de la circulație trece pe roșu.",
+  "misca": "un semafor"
+ },
+ {
+  "id": "e7g06",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "În stație, mașina are un nume: Crizantema șapte sute optzeci și trei.",
+  "misca": "stația radio"
+ },
+ {
+  "id": "e7g07",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Vor să ajungă la sediu. Dar sediul e plin de oameni care îi caută pe ei.",
+  "misca": "o ușă spartă"
+ },
+ {
+  "id": "e7g08",
+  "cap": "Crizantema 783",
+  "cine": "N",
+  "text": "Așa că ies din oraș. Și opresc într-un stufăriș.",
+  "misca": "3D: stuful"
+ },
+ {
+  "id": "e7h01",
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Acoperă mașina cu paie și cu stuf. La geamuri pun fețe de pernă.",
+  "misca": "3D: mașina dispare sub stuf"
+ },
+ {
+  "id": "e7h02",
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Detaliile astea le știm dintr-o notă scrisă de unul dintre milițieni. Arhiva a publicat-o abia luna asta.",
+  "misca": "foaia"
+ },
+ {
+  "id": "e7h03",
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Prin stație, dau locuri greșite, ca să nu-i găsească nimeni.",
+  "misca": "grafic: puncte care se mută pe hartă"
+ },
+ {
+  "id": "e7h04",
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Cât stau acolo? Într-o mărturie, o oră și jumătate. În alta, patru ore.",
+  "misca": "grafic: două ceasuri"
+ },
+ {
+  "id": "e7h05",
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Frica nu se uită la ceas.",
+  "misca": "răsuflare pe geam"
+ },
+ {
+  "id": "e7h06",
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "La un moment dat, lângă mașină se oprește o vulpe. Stă câteva minute. Se uită.",
+  "misca": "vulpea"
+ },
+ {
+  "id": "e7h07",
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Ceaușescu cere voie să iasă puțin. Cere voie.",
+  "misca": "o portieră întredeschisă"
+ },
+ {
+  "id": "e7h08",
+  "cap": "Stuful",
+  "cine": "N",
+  "text": "Când se lasă seara, vine ordinul: înapoi.",
+  "misca": "farurile se aprind sub stuf"
+ },
+ {
+  "id": "e7i01",
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "Ajung la Miliție înainte de șase. Geamurile sunt sparte.",
+  "misca": "cioburi"
+ },
+ {
+  "id": "e7i02",
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "Când vede poarta unității militare, strigă că a fost trădat.",
+  "misca": "poarta"
+ },
+ {
+  "id": "e7i03",
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "La șase și jumătate, pleacă pe ușa din spate, într-un ARO. A patra mașină.",
+  "misca": "3D: ARO"
+ },
+ {
+  "id": "e7i04",
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "Drumul durează cinci minute.",
+  "misca": "3D: farurile, strada"
+ },
+ {
+  "id": "e7i05",
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "De pe acoperiș până la poarta asta au trecut șase ore și douăzeci și șase de minute.",
+  "misca": "grafic: 6 h 26"
+ },
+ {
+  "id": "e7i06",
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "Urmează trei zile în cazarmă. O felie de brânză. Un ceai. Focuri de armă noaptea.",
+  "misca": "o cană de tablă"
+ },
+ {
+  "id": "e7i07",
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "Milițianul scrie că i s-au oferit cinci milioane de lei, ca să-i scoată de acolo.",
+  "misca": "o mână care nu ia nimic"
+ },
+ {
+  "id": "e7i08",
+  "cap": "A patra mașină",
+  "cine": "N",
+  "text": "N-a mai venit nicio mașină.",
+  "misca": "poarta închisă, ninge"
+ },
+ {
+  "id": "e7j01",
+  "cap": "Pe dreapta",
+  "cine": "N",
+  "text": "În ziua de Crăciun au fost judecați și împușcați.",
+  "misca": "curtea goală"
+ },
+ {
+  "id": "e7j02",
+  "cap": "Pe dreapta",
+  "cine": "N",
+  "text": "Pilotul găsise un câmp. Medicul, un rezervor gol. Petrișor, o cameră de lângă hol. Milițienii, un stufăriș.",
+  "misca": "3D: cele patru locuri"
+ },
+ {
+  "id": "e7j03",
+  "cap": "Pe dreapta",
+  "cine": "N",
+  "text": "Niciunul nu l-a înfruntat. Niciunul nu l-a salvat.",
+  "misca": "oglinda, goală"
+ },
+ {
+  "id": "e7j04",
+  "cap": "Pe dreapta",
+  "cine": "N",
+  "text": "Au tras pe dreapta. Și l-au lăsat să coboare.",
+  "misca": "3D: Dacia roșie pleacă, șoseaua goală"
+ }
+]
