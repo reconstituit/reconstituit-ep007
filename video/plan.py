@@ -23,16 +23,16 @@ c03 | c03_fir~right
 c04 | c04_pajiste
 c05 | c05_pachet~in; c05_pachet@ce~left*2.6
 c06 | c06_televizor!flick; c06_televizor@Dictatorul~in*2.6!flick
-d01 | d01_casca; b08_mansa@pilotul~in*2.6
+d01 | d01_casca~left*2.6; b08_mansa@pilotul~in*2.6
 d02 | g:radar
 d03 | d01_casca~in*2.4; d03_cabina@alții
 d04 | p_umbra*0.5
 d05 | p_ateriz*0.6; p_ateriz+4.4*4.4
-d05b | d05_aerodrom
+d05b | d05_aerodrom; d05_aerodrom@ajuns~left*2.4
 d06 | p_pleaca*2.0
 d07 | p_singur*2.0; d07_pantofi@până!fog
 e01 | e01_semn
-e02 | e02_mercedes~right; p_trece2@vine*1.6
+e02 | e02_mercedes~right*2.6; p_trece2@vine*1.6
 e03 | g:minute23
 e04 | p_rosie*2.4
 e05 | e05_volan; e05_volan@îl~in*2.4
@@ -55,7 +55,7 @@ f09 | f09_scaun~in; f09_scaun@pe~in*2.6
 g01 | g01_telefon; g01_telefon@L~in*2.4
 g02 | g02_chei
 g03 | p_alba*0.4; g04_bord@Nu~left*2.2
-g04 | g04_bord; g04_bord@Ionenache~right*2.6
+g04 | g04_bord~in*2.4; g04_bord@Ionenache~right*2.6
 g05 | g05_geam; g05_portiere@ei
 g06 | g06_palma
 g07 | p_urm*0.3
@@ -89,11 +89,11 @@ k02 | k02_oglinda~in
 k03 | p_final*0.6; p_final+3.6*4.2
 Z | g:end2
 """
-T=re.sub(r"(?m)^([a-k]\d\d) \|",r"e7\1 |",T)
+T=re.sub(r"(?m)^([a-k]\d\db?) \|",r"e7\1 |",T)
 S,ORDINE=dsl.citeste(T); ORDINE=[k for k in ORDINE if k not in("T","Z")]
 S["T"][0][3]["title"]=("CEAUȘESCU LA AUTOSTOP","22 decembrie 1989")
-TITLU_DUPA="e7a06"; P="e7"; CAPITOLE=[P+x for x in("b01","c01","d01","e01","f01","g01","h01","i01","j01","k01")]; GAP=.55; LEAD=.8
-PAUSE={P+k:round(v*1.1,2) for k,v in dict(a02=.7,a03=1.0,a04=1.0,a05=.7,b01=.9,b02=.7,b03=.9,b04=.6,b05=.7,b06=.35,b07=1.4,b08=1.0,c03=.8,c05=1.0,d02=.7,d04=1.2,d05=.8,d06=1.8,e01=.7,e03=.9,e04=2.2,e07=1.1,e09=1.2,e11=.6,f02=.9,f04=.7,f05=1.6,f08=.8,g02=.8,g03=.8,g06=.6,g07=.7,g08=1.3,g09=.6,h01=1.0,h04=1.4,h05=1.1,i02=.9,i03=1.0,i05=1.4,d05b=2.4,j01b=.9,j02=1.0,j03=.9,j04=.8,j05=1.0,j06=1.3,k01=1.0,k02=1.3,k03=4.6).items()}
+TITLU_DUPA="e7a06"; P="e7"; CAPITOLE=[P+x for x in("b01","c01","d01","e01","f01","g01","h01","i01","j01","k01")]; GAP=.62; LEAD=.8
+PAUSE={P+k:round(v*1.2,2) for k,v in dict(a02=.7,a03=1.0,a04=1.0,a05=.7,b01=.9,b02=.7,b03=.7,b04=.6,b05=.7,b06=.35,b07=1.4,b08=1.0,c03=.8,c05=1.0,d02=.7,d04=1.2,d05=.8,d06=1.8,e01=.7,e03=.9,e04=2.2,e07=1.1,e09=1.2,e11=.6,f02=.9,f04=.7,f05=1.5,f08=.8,g02=.8,g03=.8,g06=.6,g07=.7,g08=1.3,g09=.6,h01=1.0,h04=1.4,h05=1.1,i02=.9,i03=1.0,i05=1.2,d05b=2.4,j01b=.9,j02=1.0,j03=.9,j04=.8,j05=1.0,j06=1.3,k01=1.0,k02=1.3,k03=4.6).items()}
 def lab(k,kind,id_): return {} if k in("T","Z") or kind=="g" else {"lab":"RECONSTITUIRE"}
 def D(k,i,**o): S[P+k][i][3].update(o)
 D("a01",0,date="22 DECEMBRIE 1989 · LÂNGĂ TITU"); D("b03",0,date="BUCUREȘTI, COMITETUL CENTRAL"); D("c01",0,date="SNAGOV"); D("d05",0,date="SĂLCUȚA, DUPĂ ORA 13"); D("e10",0,date="VĂCĂREȘTI, DÂMBOVIȚA"); D("i04",0,date="TÂRGOVIȘTE, 18:30"); D("j07",0,date="25 DECEMBRIE 1989")
