@@ -45,6 +45,15 @@ P={
 # finalul: mașina pleacă, șoseaua rămâne goală
 "p_final":  dict(n=240,cars=[(R_,lambda t:(-2+1.3*max(0,t-.8)**2 if t<5.8 else 30.5+13*(t-5.8),-3.6+1.85*ss((t-1.2)/2.4),0))],cam=lambda t:((-11.5,-3.2,1.35+.25*ss(t/8)),(12,-2.2,.9),34)),
 }
+# unghiuri noi, ca nicio scenă să nu se repete
+_dt=lambda f,d:(lambda t:f(t+d))
+P["p_cade2"]=dict(n=120,env='acop',rot=1,heli=_dt(P["p_cade"]["heli"],2.4),cam=lambda t:((66,-15,-3.),(P["p_cade"]["heli"](t+2.4)[0],0,P["p_cade"]["heli"](t+2.4)[2]+1.6),34),blur=.5)
+P["p_sus2"]=dict(n=120,rot=1,heli=lambda t:(-40+14*t,-40,15-1.6*t,0,math.radians(3),math.radians(2*math.sin(t))),cam=lambda t:((-58+14*t,-47,20.5-1.6*t),(-28+14*t,-36,9-1.6*t),27),blur=.5)
+P["p_praf"]=dict(n=120,rot=1,heli=_dt(P["p_ateriz"]["heli"],2.6),cam=lambda t:((-25+.6*t,-13,3.4),(-1,-30,2.4+2.2*(1-ss(t/2.4))),30),blur=.5)
+P["p_camp2"]=dict(n=120,cam=lambda t:((-22+1.2*t,-66,10),(8,0,0),32))
+P["p_neagra2"]=dict(n=150,cars=[(N_,lambda t:(-52+15*t,-1.75,0))],cam=lambda t:((9,-6.6,1.15),(max(-30,-53+15*t),-1.7,.7),34),blur=.45,fs=5.6)
+P["p_semafor"]=dict(n=120,cars=P["p_urm2"]["cars"],cam=lambda t:((-30+19*t+9-.5*t,1.3,.95+tr(t)*.4),(-30+19*t-2,-1.7,.75),36),blur=.45)
+P["p_final2"]=dict(n=160,cars=[(R_,_dt(P["p_final"]["cars"][0][1],3.4))],cam=lambda t:((-20,-17,7.5+.4*t),(12+4*t,-1.5,0),32))
 if __name__=='__main__':
     t0=time.time(); pn=os.environ['PLAN']; VERT=pn.endswith('_v'); S=dict(P[pn] if pn in P else P[pn[:-2]]); EN=S.get('env','camp'); LU=S.get('lum',ZI)
     fr=os.environ.get('FR','1'); FR=list(range(int(fr.split('-')[0]),int(fr.split('-')[1])+1)) if '-' in fr else [int(q) for q in fr.split(',')]
