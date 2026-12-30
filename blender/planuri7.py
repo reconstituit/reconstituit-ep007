@@ -5,7 +5,7 @@ import bpy,math,random,time
 from mathutils import Vector,Matrix
 def ss(t): t=max(0,min(1,t)); return t*t*(3-2*t)
 def mx(a,b,t): return a+(b-a)*t
-tr=lambda t,f=1:(.012*math.sin(t*23*f)+.007*math.sin(t*41*f))
+tr=lambda t,f=1:0.      # fără tremur adăugat (core/docs/adr/011)
 ZI=dict(el=21,az=200); SEARA=dict(el=-1.5,az=235,exp=2.1); R_=(.36,.028,.022); N_=(.018,.018,.020); A_=(.66,.66,.63); BJ=(.48,.42,.30); AB=(.10,.18,.27); VE=(.12,.18,.13)
 P={
 # deschiderea: câmpul și șoseaua, de sus
@@ -189,7 +189,7 @@ if __name__=='__main__':
             s=Mesh(); ab=simple('girofar',(.02,.05,.42),(.02,.05,.36),5,.12); s.cyl((-1.25,0,1.425),(-1.25,0,1.455),.085,MD['negru'],24); s.cyl((-1.25,0,1.455),(-1.25,0,1.56),.070,ab,24,.055); s.obj('gir',car)
         d_=[0.]
         def masina(t,f,car=car,RO=RO,fn_=fn_):
-            x,y,r=fn_(t); z=hz(x,y) if EN in('camp','stuf') else 0; car.location=(x,y,z+(.004*math.sin(t*17) if fn_(1)!=fn_(0) else 0)); car.rotation_euler=(.003*math.sin(t*5.3),0,r); cheie(car,f,'location','rotation_euler')
+            x,y,r=fn_(t); z=hz(x,y) if EN in('camp','stuf') else 0; car.location=(x,y,z+(0. if fn_(1)!=fn_(0) else 0)); car.rotation_euler=(.003*math.sin(t*5.3),0,r); cheie(car,f,'location','rotation_euler')
             for q in RO: q.rotation_euler.y=q['sg']*(x-fn_(0)[0])*(1 if abs(r)<1.6 else -1)/DA.RT; cheie(q,f,'rotation_euler')
         mis.append(masina)
         if far:
