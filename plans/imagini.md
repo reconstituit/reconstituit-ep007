@@ -1,0 +1,69 @@
+# Imaginile ep. 007 (Z-Image: `reconstituit-ep001/seturi/zimg_ep7.json`; ChatGPT: aceleași descrieri)
+Oamenii apar numai din spate, ca mâini sau siluete. Niciun chip recognoscibil.
+- `a02_doi`: Two elderly people seen from behind standing at the edge of an empty country road by a green winter barley field, he in a long dark overcoat and a black astrakhan hat, she in a light fur-collared coat, his arm half raised to stop a car, pale low December sun, bare trees
+- `a04_caciula`: Close view from behind of an elderly man's black astrakhan hat and the turned-up collar of a dark overcoat, blurred winter field ahead
+- `a05_mana`: Close-up of an elderly man's hand in a dark overcoat sleeve raised to stop a car, blurred country road behind
+- `a06_oglinda`: Interior of an old 1980s saloon car, close-up of the rear-view mirror showing only the worried eyes of an unknown middle-aged driver, dark silhouettes blurred on the back seat, winter light
+- `b01_lumanari`: Dozens of thin candles burning on wet cobblestones at night, melted wax, a few winter flowers, a city square blurred behind
+- `b01_ghete`: Abandoned shoes and a wool scarf on a wet city street at dawn, smoke in the distance, nobody
+- `b02_piata`: A huge winter crowd seen from behind and above filling a wide city square in front of a large grey stone 1940s public building with a long balcony, flags with a hole cut in the middle, thin smoke, December 1989
+- `b02_usa`: Heavy wooden double doors of a public building being pushed open from outside by a crowd, seen from the dark hall inside, people as black silhouettes against daylight
+- `b04_scara`: Narrow concrete service staircase to a roof hatch, several people in dark winter coats climbing, seen from below and behind, daylight at the top
+- `b05_cabina`: Cramped passenger cabin of a 1980s executive helicopter, seen from the back, silhouettes of too many people in dark winter coats sitting pressed together, knees touching, daylight in the windows
+- `b08_mansa`: Close-up of a pilot's gloved hand on the cyclic stick of a 1980s helicopter, instrument panel blurred behind
+- `b09_gol`: An empty office balcony seen from inside a grand room with parquet, curtains moving in the wind, papers scattered on the floor, winter daylight, nobody
+- `c02_receptor`: An elderly man's hand gripping the black receiver of an old telephone on a polished desk, dark coat sleeve, side light from a tall window
+- `c03_fir`: A coiled black telephone cord hanging over the edge of a polished wooden desk, the receiver lying off the hook, empty luxurious room blurred
+- `c04_pajiste`: Two elderly men in dark overcoats and hats seen from behind, standing alone on a wide winter lawn by a lake, grass flattened by wind, bare trees
+- `c05_pachet`: A large parcel wrapped in white cloth and tied with string on the floor of a helicopter cabin beside dark shoes
+- `c06_televizor`: An old 1980s black and white television set glowing in a modest Romanian living room, screen showing only a blurred crowd of silhouettes in a studio, backs of a family watching
+- `d01_casca`: Helicopter pilot seen from directly behind, headset over a uniform cap, cockpit windows full of pale winter sky
+- `d03_cabina`: Extreme close-up of an old aviation headset on a man's ear seen from behind, small microphone cable, cockpit light
+- `d07_pantofi`: Close-up of an elderly man's polished black city shoes sinking in wet mud between rows of green winter barley, hem of a dark overcoat
+- `e01_semn`: A man in a grey 1980s civilian coat seen from behind standing in the middle of a country road, one arm raised high to stop a car, bare trees, low winter sun
+- `e02_mercedes`: A white 1970s Mercedes saloon passing fast on a Romanian country road, motion blur, seen from the roadside grass, winter field, no people visible
+- `e05_volan`: Close-up of a man's hands gripping the thin steering wheel of a 1980s Dacia saloon, sleeve of a brown winter coat, a doctor's leather bag on the passenger seat
+- `e06_portiera`: Rear door of a red 1980s saloon car open on a roadside, an elderly man in a dark overcoat and astrakhan hat bending to get in, seen from behind
+- `e06_ramas`: A lone man in a grey coat seen from behind standing on the verge of an empty country road, looking after a tiny red car far away
+- `e07_perete`: A bare office wall with a pale clean rectangle where a framed portrait used to hang, an empty nail above, dusty light
+- `e10_ac`: Macro of a round fuel gauge on a 1980s Dacia dashboard, needle resting at the empty end, dust, no readable text
+- `e12_canistra`: An empty dented metal jerrycan lying on its side on dry grass at a roadside, open cap, low winter sun
+- `f01_curte`: A black 1980s Dacia saloon parked in the yard of a modest Romanian village house, hens, bare vine, winter afternoon
+- `f01_petrisor`: An unknown man in work clothes and a sheepskin vest seen from behind, washing a black car with a bucket in a village yard
+- `f02_cheie`: Close-up of a hand turning the ignition key of an old car, dark dashboard, winter light
+- `f03_combinat`: Wide view of a huge 1980s steel plant with chimneys and pipes, workers in padded jackets gathering at the gate, all seen from behind, grey winter sky
+- `f04_pietre`: A worker's hands picking up stones from a muddy ground by a factory gate, legs of other workers behind
+- `f06_bancheta`: Empty front passenger seat of an old saloon car, door just left ajar, winter light on worn upholstery
+- `f06_semne`: Small paper seed bags and a plant spraying nozzle on the dashboard shelf of an old car, winter light
+- `f07_sere`: A low one-storey agricultural research building with old glass greenhouses at the edge of a town, winter afternoon, mist, nobody
+- `f08_hol`: A long empty institutional corridor with green oil-painted walls, two doors side by side ajar, light from the rooms on the floor
+- `f09_scaun`: A black astrakhan hat lying on a plain wooden table beside a simple chair in a bare office, seed samples in jars on a shelf, window light
+- `g01_telefon`: A ringing black telephone on a duty officer's desk with a green lamp, a uniform cap beside it, dark office, nobody
+- `g02_chei`: A hand in a blue-grey uniform sleeve grabbing a set of car keys from a desk, motion, office lamp
+- `g04_bord`: Two blue-grey peaked uniform caps without badges lying on the dashboard of an old white car, road ahead blurred, winter light
+- `g05_geam`: View through a dusty window of an office: a crowd of people running up a road in the distance, a curtain held aside by a hand
+- `g05_portiere`: Both rear doors of a white 1980s saloon open, an elderly man in a dark overcoat and a woman in a light coat getting in from both sides, seen from behind
+- `g06_palma`: A man's open palm pressed against the side window of an old car seen from inside, breath on the glass, blurred crowd behind
+- `g09_statie`: An old 1980s two-way car radio with a glowing dial and a hand holding its microphone, dark car interior
+- `g10_usa`: A broken glass door of a public institution, papers and overturned chairs on the floor, people as silhouettes inside, winter light
+- `h01_perna`: A white pillowcase hung inside an old car's side window, daylight glowing through the cloth, straw stalks outside
+- `h02_foaie`: Close-up of an old handwritten statement on yellowed paper held by two hands under a lamp, handwriting too blurred to read, archive folder
+- `h03_paie`: View from inside a dark car through reeds and straw covering the windscreen, thin stripes of low sunlight
+- `h04_abur`: Condensation and slow breath on a dark car window, a single drop running down, reeds blurred outside
+- `h05_vulpe`: A large red fox standing still in dry winter reeds and grass, looking straight at the camera from three metres, late afternoon light
+- `h06_portiera`: The door of a reed-covered white car opened a hand's width from inside, an elderly man's hand on the handle, dry stalks falling
+- `h06_camp`: An elderly man in a dark overcoat and an unknown militiaman in a blue-grey coat walking a few steps apart in a dusk field, both seen from behind, far silhouettes
+- `i01_cioburi`: Broken window glass on the floor tiles of a ransacked office lobby at dusk, scattered papers, boot prints
+- `i01_curte`: A dark back yard of a public institution at dusk, a white car entering with dim headlights, straw still on its roof
+- `i02_receptor`: Close-up of a uniformed hand holding a telephone receiver in a dim dispatch room, small red lamps on a switchboard
+- `i03_umbra`: The shadow of an elderly man in a hat with one arm raised, cast large on a bare office wall by a single lamp
+- `i04_poarta`: A metal back gate opening at night in an institutional yard, headlights of an off-road vehicle, breath steam, silhouettes
+- `i06_poarta`: The closed iron gate of a small army barracks at night, one lamp, light fog, a long brick wall, no text
+- `j01_masa`: A tin mug of tea and a thin slice of white cheese on a tin plate on a barrack table, one lamp
+- `j01_pat`: Two iron army beds with grey blankets in a bare barrack room at night, a dark overcoat on a hook, moonlight
+- `j02_farfurii`: Two empty tin plates and a bent spoon on a wooden table, hard side light, deep shadow
+- `j03_spate`: Silhouettes of an elderly man and an elderly woman sitting on two iron beds, back to back, faces not visible, single dim bulb
+- `j04_mana`: An open palm raised in refusal, blue-grey uniform sleeve, dark barrack room, lamp behind
+- `j05_toc`: A closed leather pistol holster with a belt lying on a barrack table beside a tin mug, dim lamp
+- `j07_curte`: An empty barracks courtyard on a grey winter morning, a bare wall, wet ground, one window, nobody
+- `k02_oglinda`: Interior of an old car, the rear-view mirror showing an empty back seat, low winter sun, road ahead
