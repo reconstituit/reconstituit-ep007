@@ -20,3 +20,8 @@
 Neconcordanțe spuse în film: radarul, durata ascunderii. Nespuse: bănuielile despre pachet și despre medic.
 ## Cererea (30 dec 2026)
 „Fuga lui Ceaușescu” TVR 684k; „Valentin Ceaușescu” 600k în 2 săptămâni; „Sfârșitul Ceaușeștilor” 339k și 286k în 1–2 săptămâni; „minut cu minut”, canal mic, 43k în 7 zile. Nicio reconstituire 3D găsită. Unghiul nostru: autostopul, patru mașini, patru șoferi care vor să scape de el.
+
+## Completări (30 dec, dimineața)
+- Jurnalul (21 dec 2026, după copilotul Mihai Ștefan): elicopterul 203; 9 oameni pe 7 locuri, rezervor plin; 10–12 m pierduți la desprindere; „De data asta am scăpat, vedem de acum încolo”; aterizare la ~200 m de șosea. Orele diferă între surse (a doua decolare 12:47 sau 13:20) → în film „puțin după ora unu”.
+- Antena 3 / EVZ (nota CNSAS, 23 dec 2026): apel anonim la dispecerat; „Eu mă duc să-l prind”; plecați fără armament; două camere; 3–4 mașini îi lovesc; vulpoi la 3–4 m; însoțit câțiva metri; sub paturi; întrebarea Elenei; cearta; 5 milioane; ordinul de a-i ucide dacă situația scapă de sub control.
+- Adevărul (Mihai Nicolae, dispecer): „podul de la combinat”; „Obiectivul zero e la noi”; curtea din spate; ARO, col. Gheorghe Dinu, 18:30 → 18:35.
