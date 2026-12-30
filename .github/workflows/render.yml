@@ -38,7 +38,7 @@ jobs:
           for f in parts/p_*.mp4; do echo "file '$f'"; done > l.txt; test $(wc -l < l.txt) = 20
           N=${GITHUB_REPOSITORY##*-}; Q=1080p; [ "${{ inputs.scale }}" = 2 ] && Q=4k; V=reconstituit_${N}_$Q.mp4; P=reconstituit_${N}_720p.mp4
           ffmpeg -v error -y -f concat -safe 0 -i l.txt -i r/audio/mix.m4a -map 0:v -map 1:a -c copy -movflags +faststart $V
-          ffmpeg -v error -y -i $V -vf scale=1280:-2 -c:v libx264 -preset medium -crf 25 -maxrate 1300k -bufsize 2600k -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart $P
           ls -la *.mp4; ffprobe -v error -show_entries format=duration -of csv=p=0 $V
-          gh release create "$TAG" $V $P --title "$TAG" --notes "$N"
-          cd r; git config user.name bot; git config user.email bot@users.noreply.github.com; mkdir -p preview; cp ../$P preview/; git add -A; git commit -qm "previzualizare $TAG"; git push -q origin HEAD:renders || (git pull -q --rebase origin renders && git push -q origin HEAD:renders)
+          gh release create "$TAG" $V --title "$TAG" --notes "$N"
+          ffmpeg -v error -y -i $V -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf 25 -maxrate 1300k -bufsize 2600k -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart $P
+          gh release upload "$TAG" $P
