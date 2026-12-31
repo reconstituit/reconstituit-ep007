@@ -7,11 +7,14 @@ def ss(t): t=max(0,min(1,t)); return t*t*(3-2*t)
 def mx(a,b,t): return a+(b-a)*t
 tr=lambda t,f=1:0.      # fără tremur adăugat (core/docs/adr/011)
 ZI=dict(el=21,az=200); SEARA=dict(el=-1.5,az=235,exp=2.1); R_=(.36,.028,.022); N_=(.018,.018,.020); A_=(.66,.66,.63); BJ=(.48,.42,.30); AB=(.10,.18,.27); VE=(.12,.18,.13)
+# camera care urmărește o mașină pornește și se oprește lin (fără smucitură)
+def lin(v,lo,hi,w=2.5):
+    a=lo+w*math.log1p(math.exp(min(60,(v-lo)/w))); return hi-w*math.log1p(math.exp(min(60,(hi-a)/w)))
 P={
 # deschiderea: câmpul și șoseaua, de sus
 "p_camp":   dict(n=150,cars=[(BJ,lambda t:(-70+15*t,-1.75,0))],cam=lambda t:((-34+5*t,-46,24-1.0*t),(4+2*t,4,0),30)),
-"p_trece":  dict(n=150,cars=[(AB,lambda t:(-42+17*t,-1.75,0))],cam=lambda t:((3.5,-7.4,.85),(max(-11,min(17,-43.5+17*t)),-1.5,.75),30),blur=.5,fs=5.6),
-"p_trece2": dict(n=150,cars=[(BJ,lambda t:(44-17*t,1.75,math.pi))],cam=lambda t:((-6,-5.2,1.35),(min(12,max(-22,45-17*t)),1.2,.7),34),blur=.5,fs=5.6),
+"p_trece":  dict(n=150,cars=[(AB,lambda t:(-42+17*t,-1.75,0))],cam=lambda t:((3.5,-7.4,.85),(lin(-43.5+17*t,-11,17),-1.5,.75),30),blur=.5,fs=5.6),
+"p_trece2": dict(n=150,cars=[(BJ,lambda t:(44-17*t,1.75,math.pi))],cam=lambda t:((-6,-5.2,1.35),(lin(45-17*t,-22,12),1.2,.7),34),blur=.5,fs=5.6),
 "p_patru":  dict(n=150,env='studio',cars=[(R_,lambda t:(0,3.3,0)),(N_,lambda t:(-.5,1.1,0)),(A_,lambda t:(-1.0,-1.1,0),1)],aro=lambda t:(-1.5,-3.4,0),cam=lambda t:((8.8-.7*t,-5.8+1.3*t,1.5),(-.6,-.1,.30),31)),
 # acoperișul
 "p_acop":   dict(n=150,env='acop',rot=.75,heli=lambda t:(0,0,.02,0,0,0),cam=lambda t:((13.5-1.0*t,-9.5+.5*t,2.0),(-.8,0,2.0),30),blur=.5),
@@ -51,7 +54,7 @@ P["p_cade2"]=dict(n=120,env='acop',rot=1,heli=_dt(P["p_cade"]["heli"],2.4),cam=l
 P["p_sus2"]=dict(n=120,rot=1,heli=lambda t:(-40+14*t,-40,15-1.6*t,0,math.radians(3),math.radians(2*math.sin(t))),cam=lambda t:((-58+14*t,-47,20.5-1.6*t),(-28+14*t,-36,9-1.6*t),27),blur=.5)
 P["p_praf"]=dict(n=120,rot=1,heli=_dt(P["p_ateriz"]["heli"],2.6),cam=lambda t:((-25+.6*t,-13,3.4),(-1,-30,2.4+2.2*(1-ss(t/2.4))),30),blur=.5)
 P["p_camp2"]=dict(n=120,cam=lambda t:((-22+1.2*t,-66,10),(8,0,0),32))
-P["p_neagra2"]=dict(n=150,cars=[(N_,lambda t:(-52+15*t,-1.75,0))],cam=lambda t:((9,-6.6,1.15),(max(-30,-53+15*t),-1.7,.7),34),blur=.45,fs=5.6)
+P["p_neagra2"]=dict(n=150,cars=[(N_,lambda t:(-52+15*t,-1.75,0))],cam=lambda t:((9,-6.6,1.15),(lin(-53+15*t,-30,60),-1.7,.7),34),blur=.45,fs=5.6)
 P["p_semafor"]=dict(n=120,cars=P["p_urm2"]["cars"],cam=lambda t:((-30+19*t+9-.5*t,1.3,.95+tr(t)*.4),(-30+19*t-2,-1.7,.75),36),blur=.45)
 P["p_final2"]=dict(n=160,cars=[(R_,_dt(P["p_final"]["cars"][0][1],3.4))],cam=lambda t:((-20,-17,7.5+.4*t),(12+4*t,-1.5,0),32))
 if __name__=='__main__':
