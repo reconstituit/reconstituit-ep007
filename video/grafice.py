@@ -38,7 +38,7 @@ def litri20(c,t,d,T):
     if t<q: text(c,"BENZINA",W/2,560,230,INK,eo(t/.2)*(1-eo(pr(t,q-.25,.25))),B,"c",10)
 def fuga(c,t,d,T):
     P=_z(c,t,d,4300,(25.535,44.90)); L=[TGV,(25.497,44.893),(25.583,44.885)]; drum(c,P,L,pr(t,.1,d*.7)); loc(c,P,TGV,"TÂRGOVIȘTE",9,-26,-20,74,"r"); loc(c,P,L[1],"Ulmi",t-.9,-26,64,54,"r"); loc(c,P,L[2],"Comișani",t-1.7,26,-16,54); nota(c,"traseu schematic, după dispecerul Miliției",t,.4)
-def ani37(c,t,d,T): text(c,"37",W/2,640,480,INK,eo(t/.2),B,"c",6); text(c,"DE ANI ÎN ARHIVĂ",W/2,780,110,GREY,eo(pr(t,.2,.3)),SB,"c",8)
+def ani37(c,t,d,T): text(c,"2026",W/2,640,420,INK,eo(t/.2),B,"c",6); text(c,"ANUL ÎN CARE APARE NOTA",W/2,780,110,GREY,eo(pr(t,.2,.3)),SB,"c",8)
 def doua_ceasuri(c,t,d,T):
     q=[at(T,"e7h03","oră",2.2),at(T,"e7h03","patru",4.)]
     for i,(x,mn,s,sb) in enumerate(((600,90,"1 H 30","o mărturie"),(1320,240,"4 ORE","nota milițianului"))):

@@ -22,7 +22,7 @@ c|N|Prima oprire e la Snagov, la palatul de pe lac.|3D: harta; lacul
 c|N|Pune mâna pe telefon. Sună în județe. Dolj. Constanța. Cluj. Argeș.|harta; o mână pe receptor
 c|N|Caută un loc unde să mai fie ascultat.|firul telefonului
 c|N|Când pleacă, cei doi oameni din conducerea partidului rămân jos.|două siluete în pajiște
-c|N|În elicopter urcă, în schimb, un pachet alb, mare. Ce era în el nu se știe nici azi.|pachetul, de aproape
+c|N|În elicopter urcă, în schimb, un pachet alb, mare. Ce era în el nu s-a aflat niciodată.|pachetul, de aproape
 c|N|Iar televiziunea a anunțat deja toată țara: dictatorul a fugit.|un televizor alb-negru
 d|N|La manșă e Vasile Maluțan, pilotul lui. Și pilotul vrea să scape de el.|casca, din spate
 d|N|Îi spune că i-a văzut radarul. Că pot fi doborâți în orice clipă.|3D: ecranul radar
@@ -63,7 +63,7 @@ g|N|Mașina Miliției trece pe roșu. O dată. Încă o dată.|un semafor
 g|N|În stație, o cheamă Crizantema șapte sute optzeci și trei.|stația radio
 g|N|Sediul e plin de oameni care îi caută chiar pe ei. Așa că ies din oraș.|o ușă spartă; 3D: harta
 h|N|Se opresc pe un câmp. Acoperă mașina cu paie și cu stuf. La geamuri pun fețe de pernă.|3D: mașina dispare sub stuf
-h|N|Detaliile astea vin dintr-o notă scrisă de milițian. Arhiva a publicat-o abia acum, după treizeci și șapte de ani.|foaia
+h|N|Detaliile astea vin dintr-o notă scrisă de milițian. Arhiva a publicat-o abia în două mii douăzeci și șase.|foaia
 h|N|Cât stau acolo? După o mărturie, o oră și jumătate. După notă, patru ore.|grafic: două ceasuri
 h|N|Frica nu se uită la ceas.|răsuflare pe geam
 h|N|La trei metri de mașină se oprește un vulpoi. Stă câteva minute. Se uită la ei. Apoi pleacă.|vulpoiul

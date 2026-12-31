@@ -14,32 +14,32 @@ b03 | p_acop*0.4
 b04 | b04_scara; p_urca@două*0.3
 b05 | g:locuri; b05_cabina@cu
 b06 | p_cade*0.0
-b07 | p_cade*2.6; p_umbra@apoi*0.2
+b07 | p_cade2; p_umbra@apoi*0.2
 b08 | b08_mansa; d01_casca@Vedem~in*2.2
 b09 | g:ora1209; b09_gol@pleacă~out
 c01 | p_lac*0.2
 c02 | c02_receptor; g:judete@sună
 c03 | c03_fir~right
 c04 | c04_pajiste
-c05 | c05_pachet~in; c05_pachet@ce~left*2.6
-c06 | c06_televizor!flick; c06_televizor@Dictatorul~in*2.6!flick
-d01 | d01_casca~left*2.6; b08_mansa@pilotul~in*2.6
+c05 | c05_pachet~in; r7_pachet@ce
+c06 | c06_televizor!flick; r7_vecini_tv@Dictatorul
+d01 | r7_nuca; r7_bord@pilotul
 d02 | g:radar
-d03 | d01_casca~in*2.4; d03_cabina@alții
-d04 | p_umbra*0.5
-d05 | p_ateriz*0.6; p_ateriz+4.4*4.4
-d05b | d05_aerodrom; d05_aerodrom@ajuns~left*2.4
+d03 | r7_fir_casca; d03_cabina@alții
+d04 | p_sus2
+d05 | p_ateriz*0.6; p_praf+4.4
+d05b | d05_aerodrom; r7_maneca@ajuns
 d06 | p_pleaca*2.0
-d07 | p_singur*2.0; d07_pantofi@până!fog
+d07 | p_camp2; d07_pantofi@până!fog
 e01 | e01_semn
-e02 | e02_mercedes~right*2.6; p_trece2@vine*1.6
+e02 | r7_limuzina; p_trece2@vine*1.6
 e03 | g:minute23
 e04 | p_rosie*2.4
-e05 | e05_volan; e05_volan@îl~in*2.4
+e05 | e05_volan; r7_trusa@îl
 e06 | e06_portiera; e06_ramas@cealaltă!fog
 e07 | e07_perete~in!dust
 e08 | p_drum_r*0.3; g:spre_targoviste@vrea
-e09 | a06_oglinda~in*2.6
+e09 | r7_maini_volan
 e10 | p_dreapta*0.3; e10_ac@că#2~in
 e11 | g:litri20
 e12 | e12_canistra~in
@@ -49,25 +49,25 @@ f03 | p_neagra*0.4; f03_combinat@ceaușescu!fog
 f04 | f04_pietre
 f05 | p_roata*0.2
 f06 | f06_bancheta~in; f06_semne@Și#2
-f07 | p_neagra*3.0; f07_sere@la#2!fog
-f08 | f08_hol~in; f08_hol@ea~left*2.6
-f09 | f09_scaun~in; f09_scaun@pe~in*2.6
-g01 | g01_telefon; g01_telefon@L~in*2.4
+f07 | p_neagra2; f07_sere@la#2!fog
+f08 | f08_hol~in; r7_doua_usi@ea
+f09 | f09_scaun~in; r7_caciula@pe
+g01 | g01_telefon; r7_cabina@L
 g02 | g02_chei
 g03 | p_alba*0.4; j05_toc@Nu~left*2.6
-g04 | g04_bord~in*2.4; g04_bord@Ionenache~right*2.6
+g04 | g04_bord~in*2.4; r7_doi@Ionenache
 g05 | g05_geam; g05_portiere@ei
 g06 | g06_palma
 g07 | p_urm*0.3
-g08 | p_urm2*0.3; p_urm2@Încă*2.2
+g08 | p_urm2*0.3; p_semafor@Încă
 g09 | g09_statie!flick
 g10 | g10_usa; g:fuga@așa
-g10b | g09_statie~in*2.6!flick
+g10b | r7_microfon
 h01 | p_stuf*0.3; h01_perna@la
-h02 | h02_foaie; g:ani37@arhiva; h02_foaie@după~in*2.6
+h02 | h02_foaie; g:ani37@arhiva; r7_cutie_arh@după
 h03 | h03_paie~right; g:doua_ceasuri@o
 h04 | h04_abur~in
-h05 | h05_vulpe; h05_vulpe@se#2~in*2.8
+h05 | h05_vulpe; r7_vulpe@se#2
 h06 | h06_portiera; h06_camp@milițianul!fog
 h07 | p_faruri*0.6
 i01 | i01_cioburi; i01_curte@intră
@@ -78,15 +78,15 @@ i05 | p_aro_d*0.6
 i06 | g:sase26; i06_poarta@6~in
 j01 | j01_masa; j01_pat@noaptea~in!dust
 j01b | j01_camion; j01_tab@Apoi~in
-j02 | j02_farfurii; j02_farfurii@slabi~in*2.6
-j03 | j03_spate; j03_spate@vezi~in*2.4
-j04 | j04_mana; j01_masa@ca~right*2.8
-j05 | j05_toc~right*2.4; j05_toc@dacă~in*2.6
-j06 | i06_poarta~out*2.8
+j02 | j02_farfurii; r7_farfurie@slabi
+j03 | j03_spate; r7_umbre@vezi
+j04 | j04_mana; r7_palma@ca
+j05 | r7_paza; r7_ceas_noapte@dacă
+j06 | r7_drum_gol
 j07 | j07_curte
-k01 | g:patru_locuri; g:patru_locuri2@petrișor; h01_perna@petic~in*2.6
+k01 | g:patru_locuri; g:patru_locuri2@petrișor; r7_stuf@petic
 k02 | k02_oglinda~in
-k03 | p_final*0.6; p_final+3.6*4.2
+k03 | p_final*0.6; p_final2+3.6
 Z | g:end2
 """
 T=re.sub(r"(?m)^([a-k]\d\db?) \|",r"e7\1 |",T)
