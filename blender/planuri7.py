@@ -55,7 +55,8 @@ P["p_neagra2"]=dict(n=150,cars=[(N_,lambda t:(-52+15*t,-1.75,0))],cam=lambda t:(
 P["p_semafor"]=dict(n=120,cars=P["p_urm2"]["cars"],cam=lambda t:((-30+19*t+9-.5*t,1.3,.95+tr(t)*.4),(-30+19*t-2,-1.7,.75),36),blur=.45)
 P["p_final2"]=dict(n=160,cars=[(R_,_dt(P["p_final"]["cars"][0][1],3.4))],cam=lambda t:((-20,-17,7.5+.4*t),(12+4*t,-1.5,0),32))
 if __name__=='__main__':
-    t0=time.time(); pn=os.environ['PLAN']; VERT=pn.endswith('_v'); S=dict(P[pn] if pn in P else P[pn[:-2]]); EN=S.get('env','camp'); LU=S.get('lum',ZI)
+    t0=time.time(); pn=os.environ['PLAN']; VERT=pn.endswith('_v'); S=dict(P[pn] if pn in P else P[pn[:-2]]); LV=dict(p_rosie=1.7,p_neagra2=1.8,p_aro_d=1.7,p_stuf=1.4,p_alba=1.4,p_pleaca=1.15,p_dreapta=1.4).get(pn[:-2],1) if VERT else 1; _c0=S['cam']; S['cam']=(lambda t:(*_c0(t)[:2],_c0(t)[2]*LV)); EN=S.get('env','camp'); LU=S.get('lum',ZI)
+    if pn=='p_rosie_v': _c1=S['cam']; S['cam']=lambda t:(_c1(t)[0],(max(-30,S['cars'][0][1](t)[0])+1.0,-2.7,.85),_c1(t)[2])      # pe verticală mașina rămâne în cadru
     fr=os.environ.get('FR','1'); FR=list(range(int(fr.split('-')[0]),int(fr.split('-')[1])+1)) if '-' in fr else [int(q) for q in fr.split(',')]
     from kit import *
     reset(); sc=bpy.context.scene; import dacia as DA,dauphin as H,scena; mis=[]; link=sc.collection.objects.link
