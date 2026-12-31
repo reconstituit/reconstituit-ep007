@@ -5,3 +5,5 @@ Ceaușescu și ceilalți oameni reali: niciun chip și nicio voce generate. Doar
 Stadiu (30 dec, 07:05): scenariul v2 gata; 24 de planuri 3D trimise la randat (`blender/README.md`). Planul de cadre, graficele și lista de 67 de imagini sunt scrise (`video/`, `plans/imagini.md`). Urmează: vocea (credite ElevenLabs), imaginile, apoi durata planurilor se reglează pe vocea reală.
 
 **4K (30 dec, 12:00):** Release `ep007-4k-1`, 8:07, verificat pe cadre și sunet. Pachetul: `episodes/publish/`, miniaturi `thumbnails/`. Nepublicat; publicarea o decide proprietarul.
+
+**31 dec, 10:20:** final: Release `ep007-4k-3` (8:10, 140 de planuri, nimic repetat, −14 LUFS), verificat plan cu plan. `4k-1` și `4k-2` sunt vechi. Neurcat; titlul, miniatura și urcarea: proprietarul.
