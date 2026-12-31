@@ -10,4 +10,5 @@ Stadiu (30 dec, 07:05): scenariul v2 gata; 24 de planuri 3D trimise la randat (`
 
 **31 dec, 21:30:** final `ep007-4k-4` (8:10, −14 LUFS), verificat: pământul nu mai tremură (27 de planuri refăcute), camera pornește lin după mașini. Acesta se urcă; `4k-3` e vechi. Neurcat: titlul și miniatura le alege proprietarul.
 
-**31 dec, 23:15 (proprietarul):** titlul ales: „Ultimele ore de libertate ale lui Ceaușescu”. Miniatura propusă după cererea lui (el și soția se ceartă, mașina nu oprește): „N-A OPRIT!”, `thumbnails/ep007_3_n_a_oprit.jpg` (`make_cearta.py`), din spate, fără chip. „Autostop” în titlu nu trage: două filme cu ideea asta au 8 și 1.100 de vizualizări.
+**31 dec, 23:15 (proprietarul):** titlul ales: „Ultimele ore de libertate ale lui Ceaușescu”. Miniatura propusă după cererea lui (el și soția se ceartă, mașina nu oprește): „MAI AU 3 ZILE”, `thumbnails/ep007_5_mai_au_3_zile.jpg` (textul „N-A OPRIT!” respins la 23:28: descria imaginea) (`make_cearta.py`), din spate, fără chip. „Autostop” în titlu nu trage: două filme cu ideea asta au 8 și 1.100 de vizualizări.
+**31 dec, 23:45:** `ep007-4k-5` = `4k-4` cu replica de abonare pe ecranul de final (ADR 013); imaginea copiată, sunetul neschimbat până la 8:01. Acesta se urcă.

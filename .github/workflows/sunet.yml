@@ -1,0 +1,21 @@
+name: sunet nou peste imagine
+# ia filmul 4K dintr-un Release, pune sunetul din renders:audio/mix.m4a și publică un Release nou (imaginea nu se randează din nou)
+on:
+  workflow_dispatch:
+    inputs:
+      din: {description: "Release-ul cu imaginea", required: true}
+      tag: {description: "Release-ul nou", required: true}
+permissions: {contents: write}
+jobs:
+  sunet:
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", DIN: "${{ inputs.din }}", TAG: "${{ inputs.tag }}"}
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: renders, path: r}
+      - run: |
+          for k in 1 2 3; do timeout 150 sudo apt-get update -qq; timeout 240 sudo apt-get install -y -qq ffmpeg && break; done
+          N=${GITHUB_REPOSITORY##*-}; V=reconstituit_${N}_4k.mp4; P=reconstituit_${N}_720p.mp4; mkdir v
+          gh release download "$DIN" -D v
+          for f in $V $P; do B=192k; [ $f = $V ] && ffmpeg -v error -y -i v/$f -i r/audio/mix.m4a -map 0:v -map 1:a -c copy -movflags +faststart $f || ffmpeg -v error -y -i v/$f -i r/audio/mix.m4a -map 0:v -map 1:a -c:v copy -c:a aac -b:a 128k -movflags +faststart $f; ffprobe -v error -show_entries format=duration -of csv=p=0 $f; done
+          gh release create "$TAG" $V $P --title "$TAG" --notes "$N"
