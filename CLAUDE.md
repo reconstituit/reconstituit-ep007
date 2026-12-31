@@ -9,3 +9,5 @@ Stadiu (30 dec, 07:05): scenariul v2 gata; 24 de planuri 3D trimise la randat (`
 **31 dec, 10:20:** final: Release `ep007-4k-3` (8:10, 140 de planuri, nimic repetat, −14 LUFS), verificat plan cu plan. `4k-1` și `4k-2` sunt vechi. Neurcat; titlul, miniatura și urcarea: proprietarul.
 
 **31 dec, 21:30:** final `ep007-4k-4` (8:10, −14 LUFS), verificat: pământul nu mai tremură (27 de planuri refăcute), camera pornește lin după mașini. Acesta se urcă; `4k-3` e vechi. Neurcat: titlul și miniatura le alege proprietarul.
+
+**31 dec, 23:15 (proprietarul):** titlul ales: „Ultimele ore de libertate ale lui Ceaușescu”. Miniatura propusă după cererea lui (el și soția se ceartă, mașina nu oprește): „N-A OPRIT!”, `thumbnails/ep007_3_n_a_oprit.jpg` (`make_cearta.py`), din spate, fără chip. „Autostop” în titlu nu trage: două filme cu ideea asta au 8 și 1.100 de vizualizări.
