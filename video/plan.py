@@ -64,7 +64,7 @@ g09 | g09_statie!flick
 g10 | g10_usa; g:fuga@așa
 g10b | r7_microfon
 h01 | p_stuf*0.3; h01_perna@la
-h02 | h02_foaie; g:ani37@arhiva; r7_cutie_arh@după
+h02 | h02_foaie; r7_cutie_arh@Arhiva; g:ani37@abia
 h03 | h03_paie~right; g:doua_ceasuri@o
 h04 | h04_abur~in
 h05 | h05_vulpe; r7_vulpe@se#2
@@ -93,7 +93,7 @@ T=re.sub(r"(?m)^([a-k]\d\db?) \|",r"e7\1 |",T)
 S,ORDINE=dsl.citeste(T); ORDINE=[k for k in ORDINE if k not in("T","Z")]
 S["T"][0][3]["title"]=("CEAUȘESCU LA AUTOSTOP","22 decembrie 1989")
 TITLU_DUPA="e7a06"; P="e7"; CAPITOLE=[P+x for x in("b01","c01","d01","e01","f01","g01","h01","i01","j01","k01")]; GAP=.62; LEAD=.8
-PAUSE={P+k:round(v*1.2,2) for k,v in dict(a02=.7,a03=1.0,a04=1.0,a05=.7,b01=.9,b02=.7,b03=.7,b04=.6,b05=.7,b06=.35,b07=1.4,b08=1.0,c03=.8,c05=1.0,d02=.7,d04=1.2,d05=.8,d06=1.8,e01=.7,e03=.9,e04=2.2,e07=1.1,e09=1.2,e11=.6,f02=.9,f04=.7,f05=1.5,f08=.8,g02=.8,g03=.8,g06=.6,g07=.7,g08=1.3,g09=.6,h01=1.0,h04=1.4,h05=1.1,i02=.9,i03=1.0,i05=1.2,d05b=2.4,j01b=.9,j02=1.0,j03=.9,j04=.8,j05=1.0,j06=1.3,k01=1.0,k02=1.3,k03=4.6).items()}
+PAUSE={P+k:round(v*1.2,2) for k,v in dict(a02=.7,a03=1.0,a04=1.0,a05=.7,b01=.9,b02=.7,b03=.52,b04=.6,b05=.7,b06=.35,b07=1.4,b08=1.0,c03=.8,c05=1.0,d02=.7,d04=1.2,d05=.8,d06=1.8,e01=.7,e03=.9,e04=2.2,e07=1.1,e09=1.2,e11=.6,f02=.9,f04=.7,f05=1.5,f08=.8,g02=.8,g03=.8,g06=.6,g07=.7,g08=1.3,g09=.6,h01=1.0,h04=1.4,h05=1.1,i02=.9,i03=1.0,i05=1.2,d05b=2.4,j01b=.9,j02=1.0,j03=.9,j04=.8,j05=1.0,j06=1.3,k01=1.0,k02=1.3,k03=4.6).items()}
 def lab(k,kind,id_): return {} if k in("T","Z") or kind=="g" else {"lab":"RECONSTITUIRE"}
 def D(k,i,**o): S[P+k][i][3].update(o)
 D("a01",0,date="22 DECEMBRIE 1989 · LÂNGĂ TITU"); D("b03",0,date="BUCUREȘTI, COMITETUL CENTRAL"); D("c01",0,date="SNAGOV"); D("d05",0,date="SĂLCUȚA, DUPĂ ORA 13"); D("e10",0,date="VĂCĂREȘTI, DÂMBOVIȚA"); D("i04",0,date="TÂRGOVIȘTE, 18:30"); D("j07",0,date="25 DECEMBRIE 1989")
