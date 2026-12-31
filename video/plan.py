@@ -6,7 +6,7 @@ a02 | a02_doi~in
 a03 | p_trece*1.2
 a04 | a04_caciula
 a05 | a05_mana; p_patru@L*0.4
-a06 | a06_oglinda~in; e02_mercedes@un~left*2.2
+a06 | a06_oglinda~in; r7_loc@un~in*1.6
 T | p_drum_s*0.2
 b01 | b01_lumanari!flick; b01_ghete@fuseseră
 b02 | b02_piata; b02_usa@înainte
@@ -32,7 +32,7 @@ d05b | d05_aerodrom; r7_maneca@ajuns
 d06 | p_pleaca*2.0
 d07 | p_camp2; d07_pantofi@până!fog
 e01 | e01_semn
-e02 | r7_limuzina; p_trece2@vine*1.6
+e02 | e02_mercedes~left*2.2; p_trece2@vine*1.6
 e03 | g:minute23
 e04 | p_rosie*2.4
 e05 | e05_volan; r7_trusa@îl
@@ -79,7 +79,7 @@ i06 | g:sase26; i06_poarta@6~in
 j01 | j01_masa; j01_pat@noaptea~in!dust
 j01b | j01_camion; j01_tab@Apoi~in
 j02 | j02_farfurii; r7_farfurie@slabi
-j03 | j03_spate; r7_umbre@vezi
+j03 | j03_spate; r7_cearta2@vezi~in
 j04 | j04_mana; r7_palma@ca
 j05 | r7_paza; r7_ceas_noapte@dacă
 j06 | r7_drum_gol
@@ -103,4 +103,4 @@ A=lambda k:P+k
 MUZICA=[("heist",A("a01"),-.2,"T",4.4,.05,3.,1),("vault_run",A("b03"),-.2,A("b07"),3.8,1.0,2.5,1),("memory_piano",A("d06"),0,A("e01"),1.0,1.5,2.5,0),("heist",A("e04"),-.2,A("e09"),2.4,.8,2.,0),("heist",A("f03"),1.8,A("f05"),3.6,1.,2.,1),("vault_run",A("g06"),-.2,A("g10"),3.0,.5,3.,1),("memory_piano",A("h03"),0,A("h05"),5.0,2.,3.,-1),("heist",A("i04"),-.2,A("i05"),4.4,1.2,2.4,0),("memory_piano",A("j06"),0,"END",0,2.5,4.5,0)]
 LOVITURI=[((A("a04"),.1),.28),(("T",.45),.34),((A("b06"),2.2),.34),((A("b09"),.2),.26),((A("e09"),1.9),.28),((A("g06"),.1),.28),((A("i03"),2.4),.28),((A("j07"),.1),.32)]
 AMBIANTE=[]; AMB_ID={}
-EFECTE=[('elicopter', 'p_cade2', 0, -17),('elicopter', 'p_sus2', 0, -20),('elicopter', 'p_praf', 0, -18),('vant_camp', 'p_camp2', 0, -28),('dacie', 'p_neagra2', 0, -20),('dacie', 'p_semafor', 0, -20),('dacie', 'p_final2', 0, -24),('elicopter_cab', 'r7_nuca', 0, -23),('elicopter_cab', 'r7_bord', 0, -23),('elicopter_cab', 'r7_fir_casca', 0, -24),('dacie', 'r7_limuzina', 0, -21),('dacie_int', 'r7_doi', 0, -26),('dacie_int', 'r7_maini_volan', 0, -27),('dacie_int', 'r7_trusa', 0, -27),('vant_camp', 'r7_maneca', 0, -28),('statie', 'r7_microfon', 0, -27),('vant_camp', 'r7_stuf', 0, -28),('vant_camp', 'r7_vulpe', 0, -28),('vant_camp', 'r7_drum_gol', 0, -30),("dacie","p_trece",0,-19),("multime","b02_piata",0,-26),("elicopter","p_acop",0,-20),("elicopter","p_urca",0,-17),("elicopter_cab","b05_cabina",0,-24),("elicopter","p_cade",0,-16),("elicopter_cab","b08_mansa",0,-23),("elicopter","p_lac",0,-22),("elicopter_cab","c05_pachet",0,-27),("elicopter_cab","d01_casca",0,-23),("elicopter","p_umbra",0,-20),("elicopter","p_ateriz",0,-17),("elicopter_pleaca","p_pleaca",0,-18),("vant_camp","p_singur",0,-28),("dacie","e02_mercedes",0,-18),("dacie","p_trece2",0,-19),("frana","p_rosie",.4,-21),("dacie_int","e05_volan",0,-27),("dacie","p_drum_r",0,-22),("dacie_int","a06_oglinda",0,-28),("dacie","p_neagra",0,-20),("multime","f03_combinat",0,-25),("pietre","f04_pietre",.2,-22),("dacie","p_roata",0,-19),("telefon","g01_telefon",0,-23),("dacie","p_alba",0,-20),("multime","g05_geam",0,-28),("dacie","p_urm",0,-19),("izbituri","p_urm",.4,-21),("dacie","p_urm2",0,-18),("statie","g09_statie",0,-27),("multime","g10_usa",0,-27),("vant_camp","p_stuf",0,-27),("vant_camp","h04_abur",0,-30),("vant_camp","h05_vulpe",0,-27),("telefon","i02_receptor",0,-32),("dacie","p_aro",0,-20),("dacie","p_aro_d",0,-21),("blindat","j01_tab",0,-24),("dacie","p_final",0,-24)]
+EFECTE=[('elicopter', 'p_cade2', 0, -17),('elicopter', 'p_sus2', 0, -20),('elicopter', 'p_praf', 0, -18),('vant_camp', 'p_camp2', 0, -28),('dacie', 'p_neagra2', 0, -20),('dacie', 'p_semafor', 0, -20),('dacie', 'p_final2', 0, -24),('elicopter_cab', 'r7_nuca', 0, -23),('elicopter_cab', 'r7_bord', 0, -23),('elicopter_cab', 'r7_fir_casca', 0, -24),('dacie', 'e02_mercedes', 0, -21),('dacie_int', 'r7_doi', 0, -26),('dacie_int', 'r7_maini_volan', 0, -27),('dacie_int', 'r7_trusa', 0, -27),('vant_camp', 'r7_maneca', 0, -28),('statie', 'r7_microfon', 0, -27),('vant_camp', 'r7_stuf', 0, -28),('vant_camp', 'r7_vulpe', 0, -28),('vant_camp', 'r7_drum_gol', 0, -30),("dacie","p_trece",0,-19),("multime","b02_piata",0,-26),("elicopter","p_acop",0,-20),("elicopter","p_urca",0,-17),("elicopter_cab","b05_cabina",0,-24),("elicopter","p_cade",0,-16),("elicopter_cab","b08_mansa",0,-23),("elicopter","p_lac",0,-22),("elicopter_cab","c05_pachet",0,-27),("elicopter_cab","d01_casca",0,-23),("elicopter","p_umbra",0,-20),("elicopter","p_ateriz",0,-17),("elicopter_pleaca","p_pleaca",0,-18),("vant_camp","p_singur",0,-28),("dacie","e02_mercedes",0,-18),("dacie","p_trece2",0,-19),("frana","p_rosie",.4,-21),("dacie_int","e05_volan",0,-27),("dacie","p_drum_r",0,-22),("dacie_int","a06_oglinda",0,-28),("dacie","p_neagra",0,-20),("multime","f03_combinat",0,-25),("pietre","f04_pietre",.2,-22),("dacie","p_roata",0,-19),("telefon","g01_telefon",0,-23),("dacie","p_alba",0,-20),("multime","g05_geam",0,-28),("dacie","p_urm",0,-19),("izbituri","p_urm",.4,-21),("dacie","p_urm2",0,-18),("statie","g09_statie",0,-27),("multime","g10_usa",0,-27),("vant_camp","p_stuf",0,-27),("vant_camp","h04_abur",0,-30),("vant_camp","h05_vulpe",0,-27),("telefon","i02_receptor",0,-32),("dacie","p_aro",0,-20),("dacie","p_aro_d",0,-21),("blindat","j01_tab",0,-24),("dacie","p_final",0,-24)]
