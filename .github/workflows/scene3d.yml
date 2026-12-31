@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       planuri: {description: "nume:cadre, separate prin spațiu", required: true}
-      samples: {default: "22"}
+      samples: {default: "40"}
 permissions: {contents: write}
 jobs:
   render:
@@ -19,7 +19,7 @@ jobs:
       - run: |
           for k in 1 2 3; do timeout 150 sudo apt-get update -qq; timeout 240 sudo apt-get install -y -qq libxi6 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3 > /dev/null && break; done
           pip install -q bpy==5.3.1 --extra-index-url https://download.blender.org/pypi/
-      - env: {CL: "${{ inputs.planuri }}", SB_SAMPLES: "${{ inputs.samples }}", K: "${{ matrix.slot }}", SB_OUT: /tmp/d7/, SB_RES: 1920x1080}
+      - env: {CL: "${{ inputs.planuri }}", SB_SAMPLES: "${{ inputs.samples }}", K: "${{ matrix.slot }}", SB_PRAG: "0.02", SB_FILTRU: "1.9", SB_OUT: /tmp/d7/, SB_RES: 1920x1080}
         run: |
           for c in $CL; do p=${c%%:*}; n=${c##*:}; PLAN=$p FR=$((K*n/50+1))-$(((K+1)*n/50)) python3 -W ignore blender/planuri7.py > /tmp/log.txt 2>&1 || { tail -30 /tmp/log.txt; exit 1; }; echo $p; tail -1 /tmp/log.txt; done
       - uses: actions/upload-artifact@v4

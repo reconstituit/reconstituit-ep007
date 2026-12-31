@@ -31,7 +31,7 @@ P={
 "p_dreapta":dict(n=150,cars=[(R_,lambda t:(-9+7.5*t-.9375*t*t if t<4 else 6.0,-1.75-2.9*ss(t/3.0),0))],cam=lambda t:((-14.5+.2*t,-3.0,1.15),(1+.6*t,-3.4,.6),36),blur=.4),
 # Dacia neagră
 "p_neagra": dict(n=150,cars=[(N_,lambda t:(-32+15*t,-1.75,0))],cam=lambda t:((-32+15*t-6.8+.4*t,-5.4,1.5+tr(t)*.5),(-32+15*t+1.0,-1.7,.75),30),blur=.45),
-"p_roata":  dict(n=120,cars=[(N_,lambda t:(-20+17*t,-1.75,0))],cam=lambda t:((-20+17*t+1.25,-4.0,.42+tr(t)*.4),(-20+17*t-.2,-2.3,.33),33),blur=.45,fs=5.6),
+"p_roata":  dict(n=162,cars=[(N_,lambda t:(-20+17*t,-1.75,0))],cam=lambda t:((-20+17*t+1.25,-4.0,.42+tr(t)*.4),(-20+17*t-.2,-2.3,.33),33),blur=.45,fs=5.6),
 # mașina Miliției
 "p_alba":   dict(n=150,cars=[(A_,lambda t:(-30+17*t,-1.75,0),1)],cam=lambda t:((-30+17*t+7.0-.5*t,.9,.62+tr(t)*.4),(-30+17*t-1.2,-1.75,.75),33),blur=.45),
 "p_urm":    dict(n=180,cars=[(A_,lambda t:(-30+19*t,-1.75+.9*math.sin(t*1.3),.05*math.cos(t*1.3)),1),(BJ,lambda t:(-37.5+19.05*t,-1.3-1.2*math.sin(t*1.05),-.055*math.cos(t*1.05))),(VE,lambda t:(-44.5+19.15*t,1.4+.5*math.sin(t),.02*math.cos(t))),(AB,lambda t:(-52+19.1*t,-1.6+.6*math.sin(t*.8),.02*math.cos(t*.8)))],cam=lambda t:((-30+19*t-31+1.2*t,-11.5,13.5),(-30+19*t-5,-.6,0),31),blur=.45),
@@ -41,7 +41,7 @@ P={
 "p_faruri": dict(n=150,env='stuf',lum=SEARA,cars=[(A_,lambda t:(0,-30,.35),1)],far=lambda t:1. if t>1.3 else 0.,acoper=lambda t:1.,cam=lambda t:((9.6,-31.5+.12*t,1.05),(-.6,-30.2,.75),36),fs=5.6),
 # ARO
 "p_aro":    dict(n=150,lum=SEARA,aro=lambda t:(-34+14*t,-1.75,0),farA=1,cam=lambda t:((-34+14*t+6.6-.4*t,-5.6,1.05+tr(t)*.4),(-34+14*t-1.1,-1.6,.95),32),blur=.45,fs=5.6),
-"p_aro_d":  dict(n=150,lum=SEARA,aro=lambda t:(-9+13*t,-1.75,0),farA=1,cam=lambda t:((-13,-3.6,1.2),(6+4*t,-1.5,.9),34),blur=.4,fs=5.6),
+"p_aro_d":  dict(n=175,lum=SEARA,aro=lambda t:(-9+13*t,-1.75,0),farA=1,cam=lambda t:((-13,-3.6,1.2),(6+4*t,-1.5,.9),34),blur=.4,fs=5.6),
 # finalul: mașina pleacă, șoseaua rămâne goală
 "p_final":  dict(n=240,cars=[(R_,lambda t:(-2+1.3*max(0,t-.8)**2 if t<5.8 else 30.5+13*(t-5.8),-3.6+1.85*ss((t-1.2)/2.4),0))],cam=lambda t:((-11.5,-3.2,1.35+.25*ss(t/8)),(12,-2.2,.9),34)),
 }
@@ -60,7 +60,8 @@ if __name__=='__main__':
     from kit import *
     reset(); sc=bpy.context.scene; import dacia as DA,dauphin as H,scena; mis=[]; link=sc.collection.objects.link
     def cheie(o,f,*d): [o.keyframe_insert(k,frame=f) for k in d]
-    T=[(f-1)/30 for f in FR]; cx=[S['cam'](t)[0][0] for t in T]; tx=[S['cam'](t)[1][0] for t in T]; x0,x1=min(cx+tx)-34,max(cx+tx)+44
+    T=[f/30 for f in range(0,S['n'],2)]+[(S['n']-1)/30]      # TOT planul, nu cadrele jobului: altfel fiecare job plantează alt sol și pământul tremură (ADR 012)
+    cx=[S['cam'](t)[0][0] for t in T]; tx=[S['cam'](t)[1][0] for t in T]; x0,x1=min(cx+tx)-34,max(cx+tx)+44
     # ---- lumina ----
     w=D.worlds.new('w'); sc.world=w; w.use_nodes=True; t=w.node_tree; bg=t.nodes['Background']
     if EN=='studio':
@@ -237,7 +238,7 @@ if __name__=='__main__':
         if last and last.dot(q)<0: q.negate()
         last=q; cam.rotation_quaternion=q; cd.lens=le*(.80 if VERT else 1); cd.dof.focus_distance=(tg-p).length; cheie(cam,f,'location','rotation_quaternion'); cd.dof.keyframe_insert('focus_distance',frame=f); cd.keyframe_insert('lens',frame=f)
         for m in mis: m(max(0,t),f)
-    scena.setari(); W_,H_=sc.render.resolution_x,sc.render.resolution_y
+    scena.setari(); sc.cycles.adaptive_threshold=float(os.environ.get('SB_PRAG','.03')); sc.cycles.filter_width=float(os.environ.get('SB_FILTRU','1.5')); W_,H_=sc.render.resolution_x,sc.render.resolution_y
     if VERT and W_>H_: sc.render.resolution_x,sc.render.resolution_y=H_,W_
     sc.render.use_motion_blur='blur' in S; sc.render.motion_blur_shutter=S.get('blur',.4); sc.render.fps=30; sc.frame_end=700
     out=os.environ.get('SB_OUT','/tmp/d7/')+pn+'_'; os.makedirs(os.path.dirname(out),exist_ok=True); print('construit',round(time.time()-t0),flush=True)
