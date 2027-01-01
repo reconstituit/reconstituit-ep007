@@ -22,3 +22,5 @@ g=np.full((H,W),2,np.uint8); F=np.zeros((H,W),np.float32); poly=[np.array([[0,0]
 for p in poly: cv2.fillPoly(F,[p],1)
 F=cv2.GaussianBlur(F,(0,0),1.1)[...,None]; o=(o*(1-F)+b*F).clip(0,255).astype(np.uint8)
 go("ep007_9_sunt_ei.jpg",low(o,490,.45),[("SUNT EI!",32,696,188,RD,"l")])
+# textul ales de proprietar (2 ian, 01:04)
+go("ep007_10_autostopul.jpg",low(o,490,.55),[("FĂCEAU",32,548,98,I,"l"),("AUTOSTOPUL",30,696,160,RD,"l")])

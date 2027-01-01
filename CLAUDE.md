@@ -16,3 +16,4 @@ Stadiu (30 dec, 07:05): scenariul v2 gata; 24 de planuri 3D trimise la randat (`
 Unealtă nouă: `bucati.yml` taie 4K-ul în bucăți de 90 MB pe `upload-tmp` pentru Studio; branch-ul se șterge după. Nu se face `git fetch` pe el.
 **2 ian, 01:05 (proprietarul, 00:55): numărul Daciei trebuie să se vadă, ca în RSR** → „7-DB-221” (format 1966–1992: prefix-județ-număr, negru pe alb; inventat, ADR 003), mașina mărită de 1,47 ori. Regulă: mașinile din anii comunismului poartă plăcuțe de epocă lizibile, nu estompate.
 **2 ian, 01:00 (proprietarul, 00:59): plăcuța la mărimea reală față de mașină**, chiar dacă numărul se citește greu. Miniatura refăcută și pusă pe YouTube.
+**2 ian, 01:08 (proprietarul, 01:04): textul miniaturii devine „FĂCEAU AUTOSTOPUL”** (`ep007_10_autostopul.jpg`), pusă pe YouTube în locul lui „SUNT EI!”.
