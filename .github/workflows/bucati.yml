@@ -1,0 +1,27 @@
+name: bucati
+# Taie filmul dintr-un Release în bucăți de 90 MB pe un branch temporar, pentru încărcarea în Studio. Branch-ul se șterge după upload.
+on:
+  workflow_dispatch:
+    inputs:
+      tag: {required: true}
+      file: {required: true}
+permissions: {contents: write}
+jobs:
+  taie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag }}
+      FILE: ${{ inputs.file }}
+    steps:
+      - run: |
+          set -e
+          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p "$FILE"
+          sha256sum "$FILE"; stat -c %s "$FILE"
+          mkdir b && split -b 90M -d -a 2 "$FILE" b/p && rm "$FILE"
+          cd b && git init -q -b upload-tmp
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git config core.compression 0 && git config http.postBuffer 157286400
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for f in p*; do git add $f; git commit -qm "$f"; git push -qf origin upload-tmp; echo "$f ok"; done
