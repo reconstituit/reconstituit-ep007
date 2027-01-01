@@ -1,5 +1,5 @@
 name: bucati
-# Taie filmul dintr-un Release în bucăți de 90 MB pe un branch temporar, pentru încărcarea în Studio. Branch-ul se șterge după upload.
+# Taie filmul dintr-un Release în bucăți de 90 MB pe un branch temporar, pentru încărcarea în Studio. După upload: file=sterge șterge branch-ul.
 on:
   workflow_dispatch:
     inputs:
@@ -17,6 +17,7 @@ jobs:
     steps:
       - run: |
           set -e
+          if [ "$FILE" = sterge ]; then gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/upload-tmp"; exit 0; fi
           gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p "$FILE"
           sha256sum "$FILE"; stat -c %s "$FILE"
           mkdir b && split -b 90M -d -a 2 "$FILE" b/p && rm "$FILE"
